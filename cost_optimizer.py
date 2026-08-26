@@ -1263,4 +1263,7 @@ override')
         ai_prompt(e) 
     ) 
  
-    print(format_ai_result(raw_ai)) 
+    print(format_ai_result(raw_ai))
+
+if __name__ == "__main__":
+    main()
